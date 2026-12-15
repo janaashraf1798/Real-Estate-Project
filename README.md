@@ -1,1 +1,1 @@
-# Real-Estate-Project
+# Real-Estate-ProjectDeveloped an interactive **Real Estate Sales Analysis Dashboard** using Power BI to analyze property sales data and uncover valuable business insights. The project focuses on sales performance, profit and loss analysis, price trends over time, and geographical distribution across different cities and streets. It also explores property characteristics such as bedrooms, bathrooms, and land value, helping transform raw data into meaningful insights through interactive visualizations.
